@@ -1,22 +1,144 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TP Programmation Web - Mohamed Aziz Manai</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Aziz Manai - TP Programmation Web</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 100%);
+      color: #0f172a;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 36px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    .badge {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1d4ed8;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin-bottom: 8px;
+      color: #0f172a;
+    }
+
+    .subtitle {
+      color: #475569;
+      font-size: 1rem;
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin-bottom: 14px;
+      color: #1e293b;
+    }
+
+    .project-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-decoration: none;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 18px 20px;
+      color: inherit;
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-2px);
+      border-color: #2563eb;
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.12);
+    }
+
+    .project-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+
+    .project-desc {
+      font-size: 0.92rem;
+      color: #475569;
+    }
+
+    .arrow {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #2563eb;
+      flex-shrink: 0;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 0.88rem;
+      color: #64748b;
+    }
+
+    @media (max-width: 540px) {
+      .container {
+        padding: 24px;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
 </head>
 <body>
-  <header>
+  <main class="container">
+    <span class="badge">ESEN La Manouba • Programmation Web</span>
     <h1>Mohamed Aziz Manai</h1>
-    <p>Filière : Business Computing / Business Intelligence - ESEN La Manouba</p>
-  </header>
+    <p class="subtitle">Filière : Business Computing / Business Intelligence</p>
 
-  <main>
     <h2>Mes projets réalisés</h2>
-    <ul>
-      <li><a href="convertisseur/">Projet 4 : Convertisseur d'unités</a></li>
-      <li><a href="pierre-feuille-ciseaux/">Projet 5 : Jeu Pierre-Feuille-Ciseaux</a></li>
-    </ul>
+    <a class="project-card" href="convertisseur/">
+      <div>
+        <div class="project-title">Projet 4 : Convertisseur d'unités</div>
+        <div class="project-desc">Conversion interactive d'unités avec interface responsive.</div>
+      </div>
+      <span class="arrow">→</span>
+    </a>
+
+    <footer>
+      Dépôt GitHub Pages — Mohamed Aziz Manai
+    </footer>
   </main>
 </body>
 </html>
+
