@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur d'unités</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Convertisseur d'unités</h1>
+    <p>Convertissez facilement une longueur, une masse ou une température.</p>
+  </header>
+
+  <main>
+    <section aria-label="Formulaire de conversion" class="carte-convertisseur">
+      <div class="champ">
+        <label for="categorie">Catégorie</label>
+        <select id="categorie">
+          <option value="longueur">Longueur</option>
+          <option value="masse">Masse</option>
+          <option value="temperature">Température</option>
+        </select>
+      </div>
+
+      <div class="champ">
+        <label for="valeur">Valeur à convertir</label>
+        <input type="number" id="valeur" step="any" placeholder="Ex. : 10">
+      </div>
+
+      <div class="ligne-unites">
+        <div class="champ">
+          <label for="unite-depart">De</label>
+          <select id="unite-depart"></select>
+        </div>
+
+        <button type="button" id="btn-inverser" aria-label="Inverser les unités">
+          ⇄ Inverser
+        </button>
+
+        <div class="champ">
+          <label for="unite-arrivee">Vers</label>
+          <select id="unite-arrivee"></select>
+        </div>
+      </div>
+
+      <div class="zone-resultat">
+        <p id="message-erreur" class="erreur" role="alert"></p>
+        <p id="resultat" aria-live="polite">Entrez une valeur pour voir le résultat.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>TP Programmation Web - Projet 4</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
