@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Table de Carthage — Restaurant</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav" aria-label="Navigation restaurant">
+      <a class="logo" href="#accueil">Table de Carthage</a>
+      <button type="button" id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#carte">Carte</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#reservation">Réservation</a></li>
+      </ul>
+    </nav>
+
+    <section id="accueil" class="hero">
+      <h1>Cuisine méditerranéenne &amp; produits frais</h1>
+      <p>Des recettes traditionnelles revisitées chaque jour au cœur de Tunis.</p>
+      <a href="#reservation" class="cta">Réserver une table</a>
+    </section>
+  </header>
+
+  <main class="container">
+    <section id="carte">
+      <h2>Carte des plats</h2>
+      <div class="menu-grid">
+        <article class="dish-card">
+          <div class="dish-badge">Entrée</div>
+          <h3>Salade méchouia grillée</h3>
+          <p>Poivrons, tomates, huile d'olive extra vierge et câpres.</p>
+          <span class="price">12 TND</span>
+        </article>
+        <article class="dish-card">
+          <div class="dish-badge">Plat</div>
+          <h3>Couscous poisson du jour</h3>
+          <p>Semoule fine, légumes de saison et bouillon parfumé.</p>
+          <span class="price">29 TND</span>
+        </article>
+        <article class="dish-card">
+          <div class="dish-badge">Dessert</div>
+          <h3>Bambalouni miel &amp; amandes</h3>
+          <p>Pâte dorée croustillante, miel d'oranger et éclats grillés.</p>
+          <span class="price">10 TND</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="apropos" class="box">
+      <h2>À propos</h2>
+      <p>Fondée pour célébrer le savoir-faire local, notre équipe sélectionne chaque matin des ingrédients de saison auprès de producteurs régionaux.</p>
+    </section>
+
+    <section id="reservation" class="box">
+      <h2>Réservation</h2>
+      <form id="resa-form" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="client-nom">Nom</label>
+            <input type="text" id="client-nom" required>
+          </div>
+          <div class="field">
+            <label for="client-date">Date</label>
+            <input type="date" id="client-date" required>
+          </div>
+          <div class="field">
+            <label for="client-personnes">Personnes</label>
+            <input type="number" id="client-personnes" min="1" max="12" value="2" required>
+          </div>
+        </div>
+        <button type="submit" class="cta">Confirmer la réservation</button>
+        <p id="resa-message" class="message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Horaires : Lun–Dim, 12h00 – 23h00 • Tél : +216 71 000 000 • Avenue Habib Bourguiba, Tunis</p>
+    <a href="../">← Retour à l'accueil du TP</a>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
