@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre - Feuille - Ciseaux</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="game">
+    <header>
+      <h1>Pierre - Feuille - Ciseaux</h1>
+      <p>Premier à 5 points remporte la partie.</p>
+    </header>
+
+    <section class="scoreboard" aria-label="Scores">
+      <div class="score-card">
+        <span>Vous</span>
+        <strong id="player-score">0</strong>
+      </div>
+      <div class="score-card">
+        <span>Ordinateur</span>
+        <strong id="computer-score">0</strong>
+      </div>
+    </section>
+
+    <section class="choices" aria-label="Choix du joueur">
+      <button type="button" class="choice-btn" data-choice="pierre">✊ Pierre</button>
+      <button type="button" class="choice-btn" data-choice="feuille">✋ Feuille</button>
+      <button type="button" class="choice-btn" data-choice="ciseaux">✌️ Ciseaux</button>
+    </section>
+
+    <p id="round-status" class="status" role="status" aria-live="polite">Faites votre choix.</p>
+
+    <button type="button" id="reset-btn" class="reset-btn">Rejouer / Réinitialiser</button>
+
+    <section class="history">
+      <h2>Historique des manches</h2>
+      <ul id="history-list"></ul>
+    </section>
+
+    <footer>
+      <a href="../">← Retour à l'accueil du TP</a>
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
