@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV / Portfolio — Mohamed Aziz Manai</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigation principale">
+      <a class="brand" href="#top">MAM</a>
+      <ul class="nav-links">
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button type="button" id="theme-toggle" class="btn-secondary">Mode sombre</button>
+    </nav>
+
+    <section id="profil" class="hero">
+      <div class="avatar" aria-hidden="true">MA</div>
+      <div>
+        <h1>Mohamed Aziz Manai</h1>
+        <p class="role">Étudiant en Business Computing / Business Intelligence (2BI G1) — ESEN La Manouba</p>
+        <p class="bio">Passionné par l'analyse de données, SQL, Python et le développement web front-end structuré.</p>
+      </div>
+    </section>
+  </header>
+
+  <main class="container">
+    <section id="formation" class="card">
+      <h2>Formation</h2>
+      <article class="item">
+        <h3>Licence en Business Computing — Spécialité Business Intelligence</h3>
+        <p class="meta">ESEN La Manouba • 2025 – Présent</p>
+        <p>Modélisation UML, programmation orientée objet (Java), bases de données SQL, statistiques et programmation web.</p>
+      </article>
+    </section>
+
+    <section id="experiences" class="card">
+      <h2>Expériences &amp; Stages</h2>
+      <article class="item">
+        <h3>Projets académiques &amp; travaux pratiques</h3>
+        <p class="meta">ESEN La Manouba • 2026</p>
+        <p>Conception d'applications web interactives en HTML5, CSS3 et JavaScript natif déployées sur GitHub Pages.</p>
+      </article>
+    </section>
+
+    <section id="competences" class="card">
+      <h2>Compétences</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <div class="skill-head"><span>HTML5 / CSS3</span><span>85%</span></div>
+          <div class="bar"><div class="fill" data-level="85"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>JavaScript (DOM)</span><span>75%</span></div>
+          <div class="bar"><div class="fill" data-level="75"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>SQL &amp; Modélisation</span><span>80%</span></div>
+          <div class="bar"><div class="fill" data-level="80"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>Python / BI</span><span>75%</span></div>
+          <div class="bar"><div class="fill" data-level="75"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="card">
+      <h2>Projets</h2>
+      <ul class="project-list">
+        <li><a href="../convertisseur/">Convertisseur d'unités</a></li>
+        <li><a href="../todo-list/">Application To-Do List</a></li>
+        <li><a href="../restaurant/">Site vitrine Restaurant</a></li>
+        <li><a href="../pierre-feuille-ciseaux/">Jeu Pierre-Feuille-Ciseaux</a></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <form id="contact-form" novalidate>
+        <div class="field">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" required>
+        </div>
+        <div class="field">
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Envoyer</button>
+        <p id="form-feedback" class="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="../">← Retour à l'accueil du TP</a>
+    <button type="button" id="back-to-top" class="btn-secondary">Retour en haut</button>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
