@@ -10,27 +10,41 @@
   <main class="game">
     <header>
       <h1>Pierre - Feuille - Ciseaux</h1>
-      <p>Premier à 5 points remporte la partie.</p>
+      <p>Le premier à 5 points gagne la partie.</p>
     </header>
 
     <section class="scoreboard" aria-label="Scores">
-      <div class="score-card">
+      <div class="score-card player">
         <span>Vous</span>
         <strong id="player-score">0</strong>
       </div>
-      <div class="score-card">
+      <div class="score-card computer">
         <span>Ordinateur</span>
         <strong id="computer-score">0</strong>
       </div>
     </section>
 
-    <section class="choices" aria-label="Choix du joueur">
+    <section class="duel" aria-label="Choix de la manche">
+      <div class="duel-card">
+        <span>Votre choix</span>
+        <strong id="player-choice-icon">?</strong>
+        <span id="player-choice-label" class="choice-label">—</span>
+      </div>
+      <span class="vs" aria-hidden="true">VS</span>
+      <div class="duel-card">
+        <span>Choix de l'ordinateur</span>
+        <strong id="computer-choice-icon">?</strong>
+        <span id="computer-choice-label" class="choice-label">—</span>
+      </div>
+    </section>
+
+    <p id="round-status" class="status" role="status" aria-live="polite">Faites votre choix.</p>
+
+    <section class="choices" aria-label="Boutons de choix">
       <button type="button" class="choice-btn" data-choice="pierre">✊ Pierre</button>
       <button type="button" class="choice-btn" data-choice="feuille">✋ Feuille</button>
       <button type="button" class="choice-btn" data-choice="ciseaux">✌️ Ciseaux</button>
     </section>
-
-    <p id="round-status" class="status" role="status" aria-live="polite">Faites votre choix.</p>
 
     <button type="button" id="reset-btn" class="reset-btn">Rejouer / Réinitialiser</button>
 
@@ -47,4 +61,3 @@
   <script src="js/script.js"></script>
 </body>
 </html>
-
